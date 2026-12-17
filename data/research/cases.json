@@ -1,0 +1,7642 @@
+[
+  {
+    "name": "train_maxwell_00",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.8312617663486424
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_01",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.9376992178429799
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_02",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.6677249580403026
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_03",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.1126203568428448
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_04",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.8802840877607521
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_05",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.0742047216835067
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_06",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.7732867185608716
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_07",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.02315842909137
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_08",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.3114290809147306
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_09",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.7115709584427904
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_10",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.0991327375102102
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_11",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.2181661951598577
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_12",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.0964935435364185
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_13",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.7290059544937206
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_14",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.6839048079474574
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_15",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.7515078690920297
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_16",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.2058238575473332
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_17",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.2528083642101664
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_18",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.0503308883564202
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_19",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.8169850347631313
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_20",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.7697702587224075
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_21",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.6832849720517334
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_22",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.379892427532237
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_maxwell_23",
+    "partition": "train",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.2318724837462955
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_00",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.2937850475805395,
+      0.11796173207290878
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_01",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.358562850349617,
+      0.13860230188210698
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_02",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.8131989630387005,
+      0.12343952211022528
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_03",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.7954032273671997,
+      0.07182445260254448
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_04",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.1769376487665109,
+      0.08803480293744347
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_05",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.1785979638036683,
+      0.12864680647326682
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_06",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.9020459604094908,
+      0.12561046744420246
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_07",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.9125330514553534,
+      0.08633282371821294
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_08",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.0628160803456237,
+      0.05325115830163939
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_09",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.6030321105239508,
+      0.09270472743575747
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_10",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.8447296914592854,
+      0.0670686963657853
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_11",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.927152912842887,
+      0.10968598543130939
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_12",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.7960219659949997,
+      0.05039295613102192
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_13",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.1246488191220108,
+      0.10881690002213092
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_14",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.7795936454111616,
+      0.12402467570415307
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_15",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.3214954223860977,
+      0.10624642871491945
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_16",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.9482181127202634,
+      0.10061972232793169
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_17",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.2066601833057966,
+      0.13021162745145548
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_18",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.0768674671745022,
+      0.0829473448215245
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_19",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.0000805775314503,
+      0.04804490853333117
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_20",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.2081543533967989,
+      0.03729112259739846
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_21",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.8029332835347052,
+      0.09997600566557555
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_22",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.207308534648497,
+      0.08363794040815373
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_alfven_23",
+    "partition": "train",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.9603820894475836,
+      0.10149073949496339
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_00",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.0022911399730492,
+      0.5343143679106301
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_01",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.6228105101439324,
+      0.3305380870731845
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_02",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.8630009469905606,
+      0.5512917635655008
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_03",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.6207286606522779,
+      0.4125521877282131
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_04",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.0013725225645398,
+      0.5603272866734552
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_05",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.2628004969463598,
+      0.33072503606341075
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_06",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.7999594132006628,
+      0.46583037647283904
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_07",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.307076677609631,
+      0.27881837327186276
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_08",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.8239977001718123,
+      0.3346674810169285
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_09",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.1853344350699597,
+      0.21504183313130976
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_10",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.6035177346846125,
+      0.2987318762133233
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_11",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.6201176165749528,
+      0.47552051935774575
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_12",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.6943931832590431,
+      0.5967754393433884
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_13",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.9042580153321325,
+      0.2955802452906445
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_14",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.8372685477492074,
+      0.45411283117647494
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_15",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.7430265650361431,
+      0.30774255357355684
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_16",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.191435584692635,
+      0.5930704889561678
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_17",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.338460861494624,
+      0.20639718180644376
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_18",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.1884039153326782,
+      0.5917528147921194
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_19",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.1183640870540903,
+      0.4270719960270879
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_20",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.973676596982521,
+      0.36622333255391176
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_21",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.8677831703444698,
+      0.405540725310238
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_22",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.172214917337422,
+      0.5421399979399761
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_acoustic_23",
+    "partition": "train",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.3151362612585524,
+      0.5573201257521326
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "train_drag_00",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.24284601548869433
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_01",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.2095903107492331
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_02",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.41877285977772716
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_03",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.1766205045891295
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_04",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.23077957234966165
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_05",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.12426516921965783
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_06",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.46934364223664515
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_07",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.45437058906002725
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_08",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.24615484222231032
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_09",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.11381979977198263
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_10",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.336679159511063
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_11",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.24625789465378742
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_12",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.22299805899040925
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_13",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.2837435797588572
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_14",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.4662333211045101
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_15",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.49716378271384987
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_16",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.46986790143626467
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_17",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.275307246176872
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_18",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.1352405330788356
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_19",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.46800167914444313
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_20",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.4786548874423162
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_21",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.278200139211911
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_22",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.3150313569332266
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "train_drag_23",
+    "partition": "train",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.13962628184303216
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "validation_maxwell_00",
+    "partition": "validation",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.911585138444696
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "validation_maxwell_01",
+    "partition": "validation",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.9197968264344794
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "validation_maxwell_02",
+    "partition": "validation",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.176110918578856
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "validation_maxwell_03",
+    "partition": "validation",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.1045058758458133
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "validation_alfven_00",
+    "partition": "validation",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.9048158081764441,
+      0.1237433624736263
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "validation_alfven_01",
+    "partition": "validation",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.9371240783198813,
+      0.10735738027298394
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "validation_alfven_02",
+    "partition": "validation",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.9867097176609838,
+      0.08052500104993794
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "validation_alfven_03",
+    "partition": "validation",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.9925475705182076,
+      0.06962114612099438
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "validation_acoustic_00",
+    "partition": "validation",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.7540271149539239,
+      0.3609767150894825
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "validation_acoustic_01",
+    "partition": "validation",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.894747321920911,
+      0.3120785378846414
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "validation_acoustic_02",
+    "partition": "validation",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.6159821717262034,
+      0.4346994946693905
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "validation_acoustic_03",
+    "partition": "validation",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.0087845160986617,
+      0.4485149001140226
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "validation_drag_00",
+    "partition": "validation",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.3962563976369555
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "validation_drag_01",
+    "partition": "validation",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.46442000491073177
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "validation_drag_02",
+    "partition": "validation",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.45017581990363753
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "validation_drag_03",
+    "partition": "validation",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.4794475939696208
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_maxwell_00",
+    "partition": "audit",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.1970900375555815
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_maxwell_01",
+    "partition": "audit",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.963668864066318
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_maxwell_02",
+    "partition": "audit",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.8115494734300097
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_maxwell_03",
+    "partition": "audit",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.3007649916679787
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_maxwell_04",
+    "partition": "audit",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.8860222310431841
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_maxwell_05",
+    "partition": "audit",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.9952713388555634
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_maxwell_06",
+    "partition": "audit",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      1.3034172770056571
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_maxwell_07",
+    "partition": "audit",
+    "family": "maxwell",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "spare0"
+    ],
+    "coefficients": [
+      0.6899316952056146
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_alfven_00",
+    "partition": "audit",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.9618602922204059,
+      0.14272573208078848
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "audit_alfven_01",
+    "partition": "audit",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.6516284343492749,
+      0.0504587575806104
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "audit_alfven_02",
+    "partition": "audit",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.8570318198422379,
+      0.10450162306477129
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "audit_alfven_03",
+    "partition": "audit",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.844953674290345,
+      0.05660864511294715
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "audit_alfven_04",
+    "partition": "audit",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.0314057509871888,
+      0.10242706907863489
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "audit_alfven_05",
+    "partition": "audit",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.0016826160786008,
+      0.06874099138850184
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "audit_alfven_06",
+    "partition": "audit",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      1.2598847963208324,
+      0.03642642944200073
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "audit_alfven_07",
+    "partition": "audit",
+    "family": "alfven",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "nu"
+    ],
+    "coefficients": [
+      0.9104542580269936,
+      0.04148608459735423
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          4,
+          62
+        ],
+        [
+          "SCALE",
+          6,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "audit_acoustic_00",
+    "partition": "audit",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.7838919092114088,
+      0.2966119883793081
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "audit_acoustic_01",
+    "partition": "audit",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.0318974285853166,
+      0.5341615589648532
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "audit_acoustic_02",
+    "partition": "audit",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.1654676452908888,
+      0.3085249095940132
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "audit_acoustic_03",
+    "partition": "audit",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.6845344489544121,
+      0.555950569574889
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "audit_acoustic_04",
+    "partition": "audit",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.0020122918689287,
+      0.42071740044344497
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "audit_acoustic_05",
+    "partition": "audit",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.8448293282811894,
+      0.3503991403912638
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "audit_acoustic_06",
+    "partition": "audit",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      1.2546906435984786,
+      0.3470410959749838
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "audit_acoustic_07",
+    "partition": "audit",
+    "family": "acoustic",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "a",
+      "d"
+    ],
+    "coefficients": [
+      0.9749517932510805,
+      0.5269800638522668
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          4
+        ],
+        [
+          "SCALE",
+          0,
+          63
+        ],
+        [
+          "SUB",
+          68,
+          69
+        ]
+      ],
+      "roots": [
+        70
+      ]
+    }
+  },
+  {
+    "name": "audit_drag_00",
+    "partition": "audit",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.26255481141484904
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_drag_01",
+    "partition": "audit",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.3379630530730558
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_drag_02",
+    "partition": "audit",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.27228811311210144
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_drag_03",
+    "partition": "audit",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.4166711351431106
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_drag_04",
+    "partition": "audit",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.2347596162291813
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_drag_05",
+    "partition": "audit",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.25939473565487536
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_drag_06",
+    "partition": "audit",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.21653107787146453
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "audit_drag_07",
+    "partition": "audit",
+    "family": "drag",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "d",
+      "spare0",
+      "spare1",
+      "spare2"
+    ],
+    "coefficients": [
+      0.4670287799329318
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          15
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "unseen_driven_pendulum_00",
+    "partition": "unseen",
+    "family": "driven_pendulum",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "k",
+      "d",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      0.879966988749824,
+      0.3862224357990246,
+      1.1797646407711277
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "SIN",
+          14,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          68
+        ],
+        [
+          "SCALE",
+          15,
+          63
+        ],
+        [
+          "SUB",
+          69,
+          70
+        ],
+        [
+          "SCALE",
+          12,
+          64
+        ],
+        [
+          "ADD",
+          71,
+          72
+        ]
+      ],
+      "roots": [
+        73
+      ]
+    }
+  },
+  {
+    "name": "unseen_driven_pendulum_01",
+    "partition": "unseen",
+    "family": "driven_pendulum",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "k",
+      "d",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      1.9992809444791235,
+      0.3146978652515965,
+      0.5615651381180089
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "SIN",
+          14,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          68
+        ],
+        [
+          "SCALE",
+          15,
+          63
+        ],
+        [
+          "SUB",
+          69,
+          70
+        ],
+        [
+          "SCALE",
+          12,
+          64
+        ],
+        [
+          "ADD",
+          71,
+          72
+        ]
+      ],
+      "roots": [
+        73
+      ]
+    }
+  },
+  {
+    "name": "unseen_driven_pendulum_02",
+    "partition": "unseen",
+    "family": "driven_pendulum",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "k",
+      "d",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      1.7973546656781991,
+      0.2975041533743843,
+      0.7124853278495363
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "SIN",
+          14,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          68
+        ],
+        [
+          "SCALE",
+          15,
+          63
+        ],
+        [
+          "SUB",
+          69,
+          70
+        ],
+        [
+          "SCALE",
+          12,
+          64
+        ],
+        [
+          "ADD",
+          71,
+          72
+        ]
+      ],
+      "roots": [
+        73
+      ]
+    }
+  },
+  {
+    "name": "unseen_driven_pendulum_03",
+    "partition": "unseen",
+    "family": "driven_pendulum",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "k",
+      "d",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      1.8083085429703387,
+      0.45748879514403573,
+      0.6784256521554282
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "SIN",
+          14,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          68
+        ],
+        [
+          "SCALE",
+          15,
+          63
+        ],
+        [
+          "SUB",
+          69,
+          70
+        ],
+        [
+          "SCALE",
+          12,
+          64
+        ],
+        [
+          "ADD",
+          71,
+          72
+        ]
+      ],
+      "roots": [
+        73
+      ]
+    }
+  },
+  {
+    "name": "unseen_driven_pendulum_04",
+    "partition": "unseen",
+    "family": "driven_pendulum",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "k",
+      "d",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      1.8631775299196849,
+      0.24609828185473515,
+      0.8335696745929222
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "SIN",
+          14,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          68
+        ],
+        [
+          "SCALE",
+          15,
+          63
+        ],
+        [
+          "SUB",
+          69,
+          70
+        ],
+        [
+          "SCALE",
+          12,
+          64
+        ],
+        [
+          "ADD",
+          71,
+          72
+        ]
+      ],
+      "roots": [
+        73
+      ]
+    }
+  },
+  {
+    "name": "unseen_driven_pendulum_05",
+    "partition": "unseen",
+    "family": "driven_pendulum",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "k",
+      "d",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      0.9655486940310057,
+      0.23667450974767468,
+      1.258363751785855
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "SIN",
+          14,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          68
+        ],
+        [
+          "SCALE",
+          15,
+          63
+        ],
+        [
+          "SUB",
+          69,
+          70
+        ],
+        [
+          "SCALE",
+          12,
+          64
+        ],
+        [
+          "ADD",
+          71,
+          72
+        ]
+      ],
+      "roots": [
+        73
+      ]
+    }
+  },
+  {
+    "name": "unseen_driven_pendulum_06",
+    "partition": "unseen",
+    "family": "driven_pendulum",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "k",
+      "d",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      0.8519939850018273,
+      0.4129823650857515,
+      1.2798211898140368
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "SIN",
+          14,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          68
+        ],
+        [
+          "SCALE",
+          15,
+          63
+        ],
+        [
+          "SUB",
+          69,
+          70
+        ],
+        [
+          "SCALE",
+          12,
+          64
+        ],
+        [
+          "ADD",
+          71,
+          72
+        ]
+      ],
+      "roots": [
+        73
+      ]
+    }
+  },
+  {
+    "name": "unseen_driven_pendulum_07",
+    "partition": "unseen",
+    "family": "driven_pendulum",
+    "inputs": [
+      "q",
+      "q_t",
+      "x"
+    ],
+    "outputs": [
+      "q_tt"
+    ],
+    "parameters": [
+      "k",
+      "d",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      1.816461451958733,
+      0.4537945173848318,
+      1.217243186130502
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "SIN",
+          14,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          68
+        ],
+        [
+          "SCALE",
+          15,
+          63
+        ],
+        [
+          "SUB",
+          69,
+          70
+        ],
+        [
+          "SCALE",
+          12,
+          64
+        ],
+        [
+          "ADD",
+          71,
+          72
+        ]
+      ],
+      "roots": [
+        73
+      ]
+    }
+  },
+  {
+    "name": "unseen_planar_00",
+    "partition": "unseen",
+    "family": "planar",
+    "inputs": [
+      "wave_xx",
+      "wave_yy",
+      "wave_zz",
+      "u"
+    ],
+    "outputs": [
+      "wave_tt"
+    ],
+    "parameters": [
+      "a",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      0.5027073847870666,
+      1.4940458127824343
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          35,
+          62
+        ],
+        [
+          "SCALE",
+          36,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_planar_01",
+    "partition": "unseen",
+    "family": "planar",
+    "inputs": [
+      "wave_xx",
+      "wave_yy",
+      "wave_zz",
+      "u"
+    ],
+    "outputs": [
+      "wave_tt"
+    ],
+    "parameters": [
+      "a",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      0.7660701639200971,
+      1.4544118927137337
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          35,
+          62
+        ],
+        [
+          "SCALE",
+          36,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_planar_02",
+    "partition": "unseen",
+    "family": "planar",
+    "inputs": [
+      "wave_xx",
+      "wave_yy",
+      "wave_zz",
+      "u"
+    ],
+    "outputs": [
+      "wave_tt"
+    ],
+    "parameters": [
+      "a",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      0.4292139083135608,
+      1.4921972060983457
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          35,
+          62
+        ],
+        [
+          "SCALE",
+          36,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_planar_03",
+    "partition": "unseen",
+    "family": "planar",
+    "inputs": [
+      "wave_xx",
+      "wave_yy",
+      "wave_zz",
+      "u"
+    ],
+    "outputs": [
+      "wave_tt"
+    ],
+    "parameters": [
+      "a",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      0.5265868546442436,
+      1.5455945026426172
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          35,
+          62
+        ],
+        [
+          "SCALE",
+          36,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_planar_04",
+    "partition": "unseen",
+    "family": "planar",
+    "inputs": [
+      "wave_xx",
+      "wave_yy",
+      "wave_zz",
+      "u"
+    ],
+    "outputs": [
+      "wave_tt"
+    ],
+    "parameters": [
+      "a",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      0.4417048488544708,
+      1.352602948670856
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          35,
+          62
+        ],
+        [
+          "SCALE",
+          36,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_planar_05",
+    "partition": "unseen",
+    "family": "planar",
+    "inputs": [
+      "wave_xx",
+      "wave_yy",
+      "wave_zz",
+      "u"
+    ],
+    "outputs": [
+      "wave_tt"
+    ],
+    "parameters": [
+      "a",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      0.7592543666446248,
+      1.4845072492359104
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          35,
+          62
+        ],
+        [
+          "SCALE",
+          36,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_planar_06",
+    "partition": "unseen",
+    "family": "planar",
+    "inputs": [
+      "wave_xx",
+      "wave_yy",
+      "wave_zz",
+      "u"
+    ],
+    "outputs": [
+      "wave_tt"
+    ],
+    "parameters": [
+      "a",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      0.5183286302953192,
+      1.1737853468128447
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          35,
+          62
+        ],
+        [
+          "SCALE",
+          36,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_planar_07",
+    "partition": "unseen",
+    "family": "planar",
+    "inputs": [
+      "wave_xx",
+      "wave_yy",
+      "wave_zz",
+      "u"
+    ],
+    "outputs": [
+      "wave_tt"
+    ],
+    "parameters": [
+      "a",
+      "b",
+      "spare0"
+    ],
+    "coefficients": [
+      0.42177534957346063,
+      1.2530048518548045
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          35,
+          62
+        ],
+        [
+          "SCALE",
+          36,
+          63
+        ],
+        [
+          "ADD",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_advection_00",
+    "partition": "unseen",
+    "family": "advection",
+    "inputs": [
+      "u_x",
+      "u_xx"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "v",
+      "spare0"
+    ],
+    "coefficients": [
+      1.1459448134133852
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          2
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "unseen_advection_01",
+    "partition": "unseen",
+    "family": "advection",
+    "inputs": [
+      "u_x",
+      "u_xx"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "v",
+      "spare0"
+    ],
+    "coefficients": [
+      1.0619003908037898
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          2
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "unseen_advection_02",
+    "partition": "unseen",
+    "family": "advection",
+    "inputs": [
+      "u_x",
+      "u_xx"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "v",
+      "spare0"
+    ],
+    "coefficients": [
+      0.8269282022518722
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          2
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "unseen_advection_03",
+    "partition": "unseen",
+    "family": "advection",
+    "inputs": [
+      "u_x",
+      "u_xx"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "v",
+      "spare0"
+    ],
+    "coefficients": [
+      0.857957721851887
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          2
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "unseen_advection_04",
+    "partition": "unseen",
+    "family": "advection",
+    "inputs": [
+      "u_x",
+      "u_xx"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "v",
+      "spare0"
+    ],
+    "coefficients": [
+      0.6806185242211885
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          2
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "unseen_advection_05",
+    "partition": "unseen",
+    "family": "advection",
+    "inputs": [
+      "u_x",
+      "u_xx"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "v",
+      "spare0"
+    ],
+    "coefficients": [
+      0.8406176066650374
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          2
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "unseen_advection_06",
+    "partition": "unseen",
+    "family": "advection",
+    "inputs": [
+      "u_x",
+      "u_xx"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "v",
+      "spare0"
+    ],
+    "coefficients": [
+      0.9240781007185891
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          2
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "unseen_advection_07",
+    "partition": "unseen",
+    "family": "advection",
+    "inputs": [
+      "u_x",
+      "u_xx"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "v",
+      "spare0"
+    ],
+    "coefficients": [
+      0.3712307803885848
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "NEG",
+          62,
+          -1
+        ],
+        [
+          "MUL",
+          67,
+          2
+        ]
+      ],
+      "roots": [
+        68
+      ]
+    }
+  },
+  {
+    "name": "unseen_burgers_00",
+    "partition": "unseen",
+    "family": "burgers",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "nu",
+      "spare0"
+    ],
+    "coefficients": [
+      0.15447439526561157
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          6,
+          62
+        ],
+        [
+          "MUL",
+          0,
+          2
+        ],
+        [
+          "SUB",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_burgers_01",
+    "partition": "unseen",
+    "family": "burgers",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "nu",
+      "spare0"
+    ],
+    "coefficients": [
+      0.10803869638623645
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          6,
+          62
+        ],
+        [
+          "MUL",
+          0,
+          2
+        ],
+        [
+          "SUB",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_burgers_02",
+    "partition": "unseen",
+    "family": "burgers",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "nu",
+      "spare0"
+    ],
+    "coefficients": [
+      0.09844153576888989
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          6,
+          62
+        ],
+        [
+          "MUL",
+          0,
+          2
+        ],
+        [
+          "SUB",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_burgers_03",
+    "partition": "unseen",
+    "family": "burgers",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "nu",
+      "spare0"
+    ],
+    "coefficients": [
+      0.15489470005594003
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          6,
+          62
+        ],
+        [
+          "MUL",
+          0,
+          2
+        ],
+        [
+          "SUB",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_burgers_04",
+    "partition": "unseen",
+    "family": "burgers",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "nu",
+      "spare0"
+    ],
+    "coefficients": [
+      0.14301603666478802
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          6,
+          62
+        ],
+        [
+          "MUL",
+          0,
+          2
+        ],
+        [
+          "SUB",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_burgers_05",
+    "partition": "unseen",
+    "family": "burgers",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "nu",
+      "spare0"
+    ],
+    "coefficients": [
+      0.09509209960609175
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          6,
+          62
+        ],
+        [
+          "MUL",
+          0,
+          2
+        ],
+        [
+          "SUB",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_burgers_06",
+    "partition": "unseen",
+    "family": "burgers",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "nu",
+      "spare0"
+    ],
+    "coefficients": [
+      0.14422938120451786
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          6,
+          62
+        ],
+        [
+          "MUL",
+          0,
+          2
+        ],
+        [
+          "SUB",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  },
+  {
+    "name": "unseen_burgers_07",
+    "partition": "unseen",
+    "family": "burgers",
+    "inputs": [
+      "u",
+      "u_x",
+      "u_xx",
+      "v_x"
+    ],
+    "outputs": [
+      "u_t"
+    ],
+    "parameters": [
+      "nu",
+      "spare0"
+    ],
+    "coefficients": [
+      0.07584351429497
+    ],
+    "graph": {
+      "nodes": [
+        [
+          "SCALE",
+          6,
+          62
+        ],
+        [
+          "MUL",
+          0,
+          2
+        ],
+        [
+          "SUB",
+          67,
+          68
+        ]
+      ],
+      "roots": [
+        69
+      ]
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "seeds": [
+    17,
+    23,
+    41
+  ],
+  "fold_seed": 56105,
+  "base": [
+    0.002,
+    0.2
+  ],
+  "selected": [
+    0.0,
+    0.0
+  ],
+  "sha256": {
+    "outputs/research/more_graphs/wide24_17.pt": "5c9e3ad0d4e1d361f376432e1d8b5570b44fb7090e0046568b812f291febd02b",
+    "outputs/research/more_graphs/wide24_23.pt": "5abc6788c4619691501b7a5ae3e192800bda3d575a8a0ec302693615a214bc2c",
+    "outputs/research/more_graphs/wide24_41.pt": "cf664968e26c685b70815ee275c4b1b72f3eb2b9f8995572de2e06621f178894",
+    "data/differential/observations.npz": "74fac99a42040e5497037a995017ea6f27cf25e7f97051c62f1d7e891559ea1d",
+    "data/differential/cases.json": "92ebbbb96678d05ad8f90fd3fa69db3d8e4eb6bee48c5c837ecf2ea37e191c5d",
+    "data/research/observations.npz": "3e83a168b75b94c917b44fc1aaed0aba7faabe5be94d6e3941ba369703699786",
+    "data/research/cases.json": "c58fd5b08ab14a86185db62de2aae87a664ef2d45b67bfed1f9ffcaf8299d65b",
+    "data/more_graphs/observations.npz": "49c9bbaca21543f5b5b16dbed2625cc54e96c749dd6689e0fa6e3400f2d37f0b",
+    "data/more_graphs/cases.json": "c157b4ee9b009188a33f15a59cb51d7ec6d1e1f7ca350d90f9f3b839bac8e3b5",
+    "outputs/research/more_graphs/j_by_seed.csv": "9efaf3e869ba3b28f56640dd9ccaee25c77dff29a63cebf91adcc64310dc6524",
+    "outputs/research/more_graphs/j_grid.csv": "84de6e776af685da06d0b701db598d5d2bd1031a83e48d90ceacffd112f6d901",
+    "outputs/research/more_graphs/j_audit.csv": "eca70619b48a4dc1f83c3a216d41dcc3b98f0b3ef58215bd3495eb67da8a1dbb"
+  }
+}

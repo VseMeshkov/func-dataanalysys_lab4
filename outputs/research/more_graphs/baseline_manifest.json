@@ -1,0 +1,8 @@
+{
+  "numpy": "1.26.4",
+  "scipy": "1.14.1",
+  "sha256": {
+    "baselines.json": "4f73bd9eaa6c7982cd2bbc215df0b14b58112372d9919104760e06113ea89c74",
+    "manifest.json": "7f8a55dda60f56a3fa3efc3b22d45af61ca73abfa51f6f8090c8166c00f6f68f"
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "size": "base",
+  "per_family": 24,
+  "train_count": 720,
+  "batch_per_family": 1,
+  "architecture": {
+    "channels": [
+      16,
+      24,
+      24
+    ],
+    "width": 96
+  },
+  "parameter_count": 519755,
+  "seed": 23,
+  "lambda4": 0.0,
+  "steps": 1000,
+  "best_step": 925,
+  "history": [
+    {
+      "step": 25,
+      "train": 6.302907466888428,
+      "validation": 6.227388858795166
+    },
+    {
+      "step": 50,
+      "train": 5.894070148468018,
+      "validation": 5.85309362411499
+    },
+    {
+      "step": 75,
+      "train": 4.30643367767334,
+      "validation": 4.308850288391113
+    },
+    {
+      "step": 100,
+      "train": 3.854353427886963,
+      "validation": 3.8905768394470215
+    },
+    {
+      "step": 125,
+      "train": 3.955227851867676,
+      "validation": 3.7531142234802246
+    },
+    {
+      "step": 150,
+      "train": 3.6667041778564453,
+      "validation": 3.582894802093506
+    },
+    {
+      "step": 175,
+      "train": 3.5175647735595703,
+      "validation": 3.521361827850342
+    },
+    {
+      "step": 200,
+      "train": 3.4259033203125,
+      "validation": 3.249384880065918
+    },
+    {
+      "step": 225,
+      "train": 3.258223295211792,
+      "validation": 3.008561611175537
+    },
+    {
+      "step": 250,
+      "train": 2.7295262813568115,
+      "validation": 2.771139144897461
+    },
+    {
+      "step": 275,
+      "train": 2.4576237201690674,
+      "validation": 2.4772634506225586
+    },
+    {
+      "step": 300,
+      "train": 2.4795401096343994,
+      "validation": 2.2709860801696777
+    },
+    {
+      "step": 325,
+      "train": 2.699065685272217,
+      "validation": 2.310007095336914
+    },
+    {
+      "step": 350,
+      "train": 2.193610906600952,
+      "validation": 1.834951639175415
+    },
+    {
+      "step": 375,
+      "train": 1.6398046016693115,
+      "validation": 1.7068312168121338
+    },
+    {
+      "step": 400,
+      "train": 1.3610769510269165,
+      "validation": 1.6422539949417114
+    },
+    {
+      "step": 425,
+      "train": 1.5251455307006836,
+      "validation": 1.583526849746704
+    },
+    {
+      "step": 450,
+      "train": 1.7538882493972778,
+      "validation": 1.4318273067474365
+    },
+    {
+      "step": 475,
+      "train": 1.8126955032348633,
+      "validation": 1.335040807723999
+    },
+    {
+      "step": 500,
+      "train": 1.513693928718567,
+      "validation": 1.1980489492416382
+    },
+    {
+      "step": 525,
+      "train": 0.8585067391395569,
+      "validation": 1.2271714210510254
+    },
+    {
+      "step": 550,
+      "train": 1.7309765815734863,
+      "validation": 1.3102319240570068
+    },
+    {
+      "step": 575,
+      "train": 1.295657753944397,
+      "validation": 1.2126610279083252
+    },
+    {
+      "step": 600,
+      "train": 0.8167126774787903,
+      "validation": 1.134244441986084
+    },
+    {
+      "step": 625,
+      "train": 1.0131044387817383,
+      "validation": 1.3165006637573242
+    },
+    {
+      "step": 650,
+      "train": 0.9871964454650879,
+      "validation": 1.157573938369751
+    },
+    {
+      "step": 675,
+      "train": 1.426939606666565,
+      "validation": 0.9537270665168762
+    },
+    {
+      "step": 700,
+      "train": 1.3164944648742676,
+      "validation": 0.9671990871429443
+    },
+    {
+      "step": 725,
+      "train": 0.7146292924880981,
+      "validation": 1.0443968772888184
+    },
+    {
+      "step": 750,
+      "train": 1.0257887840270996,
+      "validation": 0.9377548098564148
+    },
+    {
+      "step": 775,
+      "train": 1.799790382385254,
+      "validation": 0.8688972592353821
+    },
+    {
+      "step": 800,
+      "train": 1.573695421218872,
+      "validation": 1.0598076581954956
+    },
+    {
+      "step": 825,
+      "train": 1.3672261238098145,
+      "validation": 0.7364968657493591
+    },
+    {
+      "step": 850,
+      "train": 1.1393024921417236,
+      "validation": 0.9530984163284302
+    },
+    {
+      "step": 875,
+      "train": 0.6772093176841736,
+      "validation": 0.9189534187316895
+    },
+    {
+      "step": 900,
+      "train": 1.056976318359375,
+      "validation": 0.8969916105270386
+    },
+    {
+      "step": 925,
+      "train": 0.5063661336898804,
+      "validation": 0.6217968463897705
+    },
+    {
+      "step": 950,
+      "train": 0.7337661981582642,
+      "validation": 0.8581515550613403
+    },
+    {
+      "step": 975,
+      "train": 0.3748220205307007,
+      "validation": 0.6433970332145691
+    },
+    {
+      "step": 1000,
+      "train": 0.8536641001701355,
+      "validation": 0.8106437921524048
+    }
+  ],
+  "families": [
+    "acoustic",
+    "alfven",
+    "anisotropic",
+    "axial",
+    "cubic",
+    "cubic_drag",
+    "decay",
+    "diffusion_decay",
+    "drag",
+    "drift_decay",
+    "driven_drag",
+    "duffing",
+    "forced",
+    "free_duffing",
+    "harmonic",
+    "heat",
+    "klein_gordon",
+    "logistic",
+    "maxwell",
+    "membrane",
+    "navier",
+    "navier_forced",
+    "pendulum",
+    "rayleigh",
+    "simple_pendulum",
+    "spring",
+    "string",
+    "transport",
+    "vdp",
+    "wave"
+  ],
+  "torch": "2.5.1",
+  "numpy": "1.26.4"
+}

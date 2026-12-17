@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/ILIAHHne63/lab4",
+  "commit": "99df0241b1ead958fddc1383a8747fe9ac6e2c07",
+  "files": [
+    {
+      "file": "data/prepared/cases.json",
+      "sha256": "62cf5477487e1c24cf214da7b8ff0a115630394029286e1ed40929c4a7dde63f"
+    },
+    {
+      "file": "data/prepared/observations.npz",
+      "sha256": "796db4f0014ea24deb2dc110780ce5a6b51a9a884c26d7a167eb9d786de3b31b"
+    }
+  ]
+}

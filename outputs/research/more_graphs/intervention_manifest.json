@@ -1,0 +1,48 @@
+{
+  "seeds": [
+    17,
+    23,
+    41
+  ],
+  "split_seed": 56106,
+  "weights": [
+    0.002,
+    0.2
+  ],
+  "generation": {
+    "base": {
+      "train": 352,
+      "validation": 921,
+      "audit": 1729
+    },
+    "research": {
+      "train": 4141,
+      "validation": 4142,
+      "audit": 4143,
+      "unseen": 4144
+    },
+    "more": {
+      "train": 56101,
+      "validation": 56102,
+      "audit": 56103,
+      "unseen": 56104
+    }
+  },
+  "sha256": {
+    "data/more_graphs/alternative.npz": "57331a8fcf1a49203227da0fb227729f925f19b85e3fcf4d47b2ab4770d137ae",
+    "outputs/research/more_graphs/intervention_choices.csv": "f66db1a371dd5da4633b084eee4c48c039851e9bbf47d6fc67fb594d99b434a8",
+    "outputs/research/more_graphs/manifest.json": "7f8a55dda60f56a3fa3efc3b22d45af61ca73abfa51f6f8090c8166c00f6f68f",
+    "data/differential/observations.npz": "74fac99a42040e5497037a995017ea6f27cf25e7f97051c62f1d7e891559ea1d",
+    "data/differential/cases.json": "92ebbbb96678d05ad8f90fd3fa69db3d8e4eb6bee48c5c837ecf2ea37e191c5d",
+    "data/research/observations.npz": "3e83a168b75b94c917b44fc1aaed0aba7faabe5be94d6e3941ba369703699786",
+    "data/research/cases.json": "c58fd5b08ab14a86185db62de2aae87a664ef2d45b67bfed1f9ffcaf8299d65b",
+    "data/more_graphs/observations.npz": "49c9bbaca21543f5b5b16dbed2625cc54e96c749dd6689e0fa6e3400f2d37f0b",
+    "data/more_graphs/cases.json": "c157b4ee9b009188a33f15a59cb51d7ec6d1e1f7ca350d90f9f3b839bac8e3b5",
+    "outputs/research/more_graphs/wide24_17.pt": "5c9e3ad0d4e1d361f376432e1d8b5570b44fb7090e0046568b812f291febd02b",
+    "outputs/research/more_graphs/predictions_wide24_17.json": "aa13c5d1502c5ef91e9168b9eefbaccd78a51696621336af33e2e59a91303429",
+    "outputs/research/more_graphs/wide24_23.pt": "5abc6788c4619691501b7a5ae3e192800bda3d575a8a0ec302693615a214bc2c",
+    "outputs/research/more_graphs/predictions_wide24_23.json": "cb399491a4c38c445a6d05ba54d7770905debd1e6dc00847d61ef3f9cc347122",
+    "outputs/research/more_graphs/wide24_41.pt": "cf664968e26c685b70815ee275c4b1b72f3eb2b9f8995572de2e06621f178894",
+    "outputs/research/more_graphs/predictions_wide24_41.json": "04e5e3185f0fc2a61b1a55657be7b0fb2583f7d61c977b07ef8f29ce4b2f14f9"
+  }
+}

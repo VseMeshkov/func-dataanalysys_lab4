@@ -1,0 +1,18 @@
+{
+  "seeds": {
+    "train": 4141,
+    "validation": 4142,
+    "audit": 4143,
+    "unseen": 4144
+  },
+  "per_family": {
+    "train": 24,
+    "validation": 4,
+    "audit": 8,
+    "unseen": 8
+  },
+  "sha256": {
+    "cases.json": "c58fd5b08ab14a86185db62de2aae87a664ef2d45b67bfed1f9ffcaf8299d65b",
+    "observations.npz": "3e83a168b75b94c917b44fc1aaed0aba7faabe5be94d6e3941ba369703699786"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "seeds": [
+    17,
+    23,
+    41
+  ],
+  "budgets": [
+    24,
+    6
+  ],
+  "sizes": {
+    "small": {
+      "channels": [
+        8,
+        12,
+        12
+      ],
+      "width": 48
+    },
+    "base": {
+      "channels": [
+        16,
+        24,
+        24
+      ],
+      "width": 96
+    },
+    "large": {
+      "channels": [
+        32,
+        48,
+        48
+      ],
+      "width": 192
+    }
+  },
+  "torch": "2.10.0+cu128",
+  "numpy": "1.26.4",
+  "sha256": {
+    "outputs/research/manifest.json": "b484ecbc1267330e0571446fe9d4ea40aeb387a2dfac07aa71eea507024f74ad",
+    "outputs/research/sizes/small/cnn_17_0.pt": "0efbfe81f2e168cf01ad1d4648eea367a59d26b2483acccf40e97d627246c125",
+    "outputs/research/sizes/small/cnn_17_0.json": "e4c9b0cf9d5014b949d27ab402c5bc471fc0abed0251d3e4ffa0a9f0b027f1f0",
+    "outputs/research/sizes/small_24_17.json": "f50a3ec0c200217918c9734593564279afbf83770c6128a44801e5233658f045",
+    "outputs/research/sizes/small/cnn_23_0.pt": "a04560894e779c51697e3c2f6a224cadacaa46a5efb698028924c74a4a510714",
+    "outputs/research/sizes/small/cnn_23_0.json": "3ae2b456e0520c11375f9368aaf90a5d2ff881b396c1227c15aab3e37fe97ba5",
+    "outputs/research/sizes/small_24_23.json": "dbb76eaf4e8e54336f6ff99a8f766655c7e833451547fd19aecaa34c93d8845f",
+    "outputs/research/sizes/small/cnn_41_0.pt": "363f5fde7b4b0231d6556d9bd86f1a135c3c94f77d545b194768e67e4f2ac58d",
+    "outputs/research/sizes/small/cnn_41_0.json": "a0a75f93cf110e5643e74c0c38c995dfa44ce173f5e22428f9318e21a40768c2",
+    "outputs/research/sizes/small_24_41.json": "eb6ac14f67ec0901449cebde1d509f8f0b387121a88b25fafd88421a7aaba25e",
+    "outputs/research/cnn_17_0.pt": "b592992612be32e7d45cdea44bf7e1f5a2bcb2f6668b6c52f06d95883b3610cf",
+    "outputs/research/cnn_17_0.json": "46c2402d025577b77d3177961401d7610b16f012dc9d266ebf75873a8b03cff0",
+    "outputs/research/sizes/base_24_17.json": "876d07cf1f670fe5eadf346a3856e7ef47d026de9ebd4184e15dd652c1676cc6",
+    "outputs/research/cnn_23_0.pt": "b44a640313ecbbf1985a57acd1eb865e7b52c89ba8539569499c94063c37e4d7",
+    "outputs/research/cnn_23_0.json": "aeddb3b4ee0c5e3af9b25f94bf467c0fed08290ec499b40d0f0eccfc50ef5633",
+    "outputs/research/sizes/base_24_23.json": "52a20cb0022d4d3ae883a81abef97483bfd16619dc19a47ee52015cbeae57a55",
+    "outputs/research/cnn_41_0.pt": "b1d4b79125c539fd5dbcac008de255971b815388bc5c05f4158dc4201b19ee2a",
+    "outputs/research/cnn_41_0.json": "c2c7889fb63eb439c9226bcf3bd633b08925389bd56cc79b1c485b1bb9355ab5",
+    "outputs/research/sizes/base_24_41.json": "68420f9698fc2ed89195426e331bbd91e5eac47ee7cba8b4de1bcf0e54cbc98e",
+    "outputs/research/sizes/large/cnn_17_0.pt": "16d16ab2ba93d4548665c84c4e78c1a31f0a5afd4aeacd0255c11c2368d58766",
+    "outputs/research/sizes/large/cnn_17_0.json": "3ee905da69ff8803a8931089d76e3d8ba17fbf2a8d6e074ee89a27d3e31acd11",
+    "outputs/research/sizes/large_24_17.json": "5c91c8531dd04f0ef8b62a46c99cbeb30ada8fbbf7f345f473068a0d40ba3f69",
+    "outputs/research/sizes/large/cnn_23_0.pt": "ad668c2ead9d6a867fd70defa3f91c819e0a3bfc53d3edf0c2338f814a323528",
+    "outputs/research/sizes/large/cnn_23_0.json": "805148f6f8a84704b404cc87bb278f7a07aa2d2e122ec4945910d928ff82cafb",
+    "outputs/research/sizes/large_24_23.json": "282acda51e36548569ba2df173bedf8ba4d9c775b778b106f20e866674df7efe",
+    "outputs/research/sizes/large/cnn_41_0.pt": "c28784996449fb7b339f0d774a8e071b0be8a809910461842ebb5a3f2da46c8c",
+    "outputs/research/sizes/large/cnn_41_0.json": "74c88a45eaaca56f5b53a8f1919dd38e97537e0ce17448a8fcc316d6087b5887",
+    "outputs/research/sizes/large_24_41.json": "1cfab993369e5c9e8fc830c60c8d4037c741baf14105931835b9b3e6cd4367e0",
+    "outputs/research/sizes/small_6/cnn_17_0.pt": "a2f75f8118798becb1e1a67fd994d3487b4cc3aa38c2863ccb2d46bc21b9a6e0",
+    "outputs/research/sizes/small_6/cnn_17_0.json": "46c83d8672c71de0e23c8a9d1b0c107fc1f6bc3ca378741e6a97ed93eb609a03",
+    "outputs/research/sizes/small_6_17.json": "57b005e6519eaee694d9dfeca7ff5d5e104c7b7a0ac32016c1eaabc03f028ef3",
+    "outputs/research/sizes/small_6/cnn_23_0.pt": "8f4bfe656177f38da1cc86cf32b3b54bdd0d2c67daec33a6a4a11e73142b1f56",
+    "outputs/research/sizes/small_6/cnn_23_0.json": "45c8abf6014b55d7c929ff5415776b95af1fff1215b505ed9d6f4aa883a2243d",
+    "outputs/research/sizes/small_6_23.json": "b3b9ace8a13eb13bdd21e76f6d4ca3aee53cc9ddb0fdaae0242d37c2cb0e49e1",
+    "outputs/research/sizes/small_6/cnn_41_0.pt": "100bb1a4a195c5f0e0bd40bc1f69236510a1dd6283a11242b790ef57362479fe",
+    "outputs/research/sizes/small_6/cnn_41_0.json": "aa1edfc37de038345fb87894b8788559bf629b462400c9dd8e51bc50cf2dfffb",
+    "outputs/research/sizes/small_6_41.json": "77e3f3fd1d23a54548dbe7fdc4a4c0a3acb23f74a76cca8ee4a29c4d8e2372c4",
+    "outputs/research/sizes/base_6/cnn_17_0.pt": "c1c0bc602dff0a890953b8b8ba511f000bb2355b6cfcec083c3d51393cef8f35",
+    "outputs/research/sizes/base_6/cnn_17_0.json": "d8ddf55b2817be9bf8a3c4d7613fa9f412ec1314dea81183b08c7b89b51f1e0c",
+    "outputs/research/sizes/base_6_17.json": "14481b8104e5df5a6fe495d18fe9ae23fdb9ecefda0d7e56915a7c41b424e72b",
+    "outputs/research/sizes/base_6/cnn_23_0.pt": "13d4e35e707bc132ed35ff07203ce6556efc647f11450a464f0009db9e1cca90",
+    "outputs/research/sizes/base_6/cnn_23_0.json": "ee4b3bb38232e0fb0a6512fc820a3258ab18bddc3f84e206336d98b01d5f37e0",
+    "outputs/research/sizes/base_6_23.json": "f51cb034e06f42fef23877f848751bc749a8d3a4a079310335211bfe9286fe69",
+    "outputs/research/sizes/base_6/cnn_41_0.pt": "96f9f3f4ccf8ed511d69e4f498bdf5b3acb566952c94761a7cb131dd2b2a87eb",
+    "outputs/research/sizes/base_6/cnn_41_0.json": "b7bb9e9f49ec1d2296a61046083c6e183d6d12696b2b5763917fe0db81052b55",
+    "outputs/research/sizes/base_6_41.json": "31efd5d437403e8251564e51f2363c26bae2ee470c86cd996a5716919339f396",
+    "outputs/research/sizes/large_6/cnn_17_0.pt": "61ab0e6e7279575d54772f19e535c3b8253f76169dd410659b13b28ae36dce9a",
+    "outputs/research/sizes/large_6/cnn_17_0.json": "4029f01578521030617b392a2be4e28bb3cc74bb746da55bd50b8e0fb6649e13",
+    "outputs/research/sizes/large_6_17.json": "169ed2402bc08caa31c52f1e046805a954afcad4859f37f1f005b419da020de1",
+    "outputs/research/sizes/large_6/cnn_23_0.pt": "2821407c079668b2fa8e86b41916279003607b30ba34070cb60b97dbea8a707a",
+    "outputs/research/sizes/large_6/cnn_23_0.json": "060737f8e63f96fdf3bccc2dda3945edfb579ea36aeebff7f7c0bc936d9dc33a",
+    "outputs/research/sizes/large_6_23.json": "1b91ad9613f83211fef1c59cfbec7de02ed14425c204d6b5d413975f8761b492",
+    "outputs/research/sizes/large_6/cnn_41_0.pt": "0a48c8834fe2d9c7475030f6f883c551715edcc71676ef9db78df27a41f9d451",
+    "outputs/research/sizes/large_6/cnn_41_0.json": "8167be994a3ecae0c4136a88d8060d502037913613f0edb29a98d512cbb8dc33",
+    "outputs/research/sizes/large_6_41.json": "7cf02926623adcf33910209f1acc0cd2891a5660c50843c9597552042385d972"
+  }
+}

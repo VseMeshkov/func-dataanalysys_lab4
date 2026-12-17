@@ -1,0 +1,9 @@
+numpy>=1.24
+matplotlib>=3.7
+torch>=2.5
+nbformat>=5.9
+nbclient>=0.10
+ipykernel>=6.29
+scipy>=1.10
+pandas>=1.5
+nbconvert>=7.0
